@@ -1,0 +1,59 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Captação de Dados para Doação de Sangue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form id="doacaoSangue">
+
+    <h2>Sistema de Captação de Dados para Doação de Sangue</h2>
+    <p class="subtitulo">Preencha os campos abaixo para se candidatar para a doação.</p>
+ 
+        <label for="nome">Nome completo *</label>
+        <input type="text" id="nome" placeholder="Digite seu nome completo">
+ 
+        <label for="email">E-mail *</label>
+        <input type="email" id="email" placeholder="Digite seu e-mail">
+
+        <label for="idade">Idade *</label>
+        <input type="number" id="idade" placeholder="Digite sua idade">
+
+        <label for="peso">Peso *</label>
+        <input type="number" id="peso" placeholder="Digite seu peso">
+
+        <label for="tipoSanguineo">Tipo sanguíneo *</label>
+        <select id="tipoSanguineo">
+            <option value="">Selecione</option>
+            <option value="A+">A+</option>
+            <option value="A-">A-</option>
+            <option value="B+">B+</option>
+            <option value="B-">B-</option>
+            <option value="AB+">AB+</option>
+            <option value="AB-">AB-</option>
+            <option value="O+">O+</option>
+            <option value="O-">O-</option>
+        </select>
+ 
+        <label for="telefone">Telefone *</label>
+        <input type="text" id="telefone" placeholder="Ex: (47) 99999-9999">
+ 
+        <label for="cidade">Cidade *</label>
+        <input type="text" id="cidade" placeholder="Digite sua cidade">
+        
+        <label for="estado">Estado *</label>
+        <input type="text" id="estado" placeholder="Digite seu estado">
+        
+ 
+        <button type="submit">Enviar Cadastro</button>
+ 
+    </form>
+ 
+    <div id="resultado"></div>
+ 
+    <script src="scripts.js"></script>
+ 
+</body>
+</html>
