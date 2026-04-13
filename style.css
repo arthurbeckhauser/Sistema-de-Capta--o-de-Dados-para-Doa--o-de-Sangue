@@ -7,15 +7,15 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: #f4f4f4;
-    background-image: url(assets/fundo.avif);
+    background-image: url(assets/fundohospital.jpg);
     padding: 30px 20px;
-    color: #333;
+    color: #000000;
 }
  
 h2 {
     text-align: center;
     margin-bottom: 6px;
-    color: #333;
+    color: #000000;
 }
  
 .subtitulo {
@@ -53,7 +53,7 @@ textarea {
     border: 1px solid #ccc;
     border-radius: 5px;
     font-size: 14px;
-    color: #333;
+    color: #000000;
     background-color: #fafafa;
 }
  
@@ -83,7 +83,6 @@ textarea {
     display: flex;
     align-items: center;
     gap: 5px;
-    cursor: pointer;
 }
  
 .checkbox-grupo {
@@ -97,14 +96,12 @@ textarea {
     margin-top: 3px;
     width: 16px;
     height: 16px;
-    cursor: pointer;
 }
  
 .checkbox-grupo label {
     margin: 0;
     font-weight: normal;
     font-size: 14px;
-    cursor: pointer;
 }
  
 button[type="submit"] {
@@ -112,16 +109,11 @@ button[type="submit"] {
     width: 100%;
     margin-top: 24px;
     padding: 12px;
-    background-color: #4a90d9;
+    background-color: #81bffd;
     color: #fff;
     border: none;
     border-radius: 5px;
     font-size: 15px;
-    cursor: pointer;
-}
- 
-button[type="submit"]:hover {
-    background-color: #357abd;
 }
  
 .escondido {
@@ -149,12 +141,3 @@ button[type="submit"]:hover {
     margin: 4px 0;
 }
  
-.aviso {
-    background-color: #fff8e1;
-    border-left: 4px solid #f9a825;
-    padding: 10px 14px;
-    margin-top: 12px;
-    border-radius: 4px;
-    font-size: 13px;
-    color: #5f4c00;
-}
